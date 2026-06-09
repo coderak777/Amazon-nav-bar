@@ -1,0 +1,27 @@
+body{
+    background-color: aqua;
+    font-family: Arial, sans-serif;
+    
+}
+
+
+#nav-bar{
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+}
+#logo{
+    color:rgb(255, 153, 0);
+}
+#contacts{
+    display: flex;
+    gap: 25px;
+    
+}
+#contacts a{
+    color:white;
+    text-decoration: none;
+}
+#search-bar{
+    width:fit-content;
+}
