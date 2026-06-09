@@ -9,6 +9,11 @@ body{
     background-color: black;
     display: flex;
     justify-content: space-between;
+    border-color:white;
+    align-items:center;
+    border-style:solid;
+    
+    
 }
 #logo{
     color:rgb(255, 153, 0);
